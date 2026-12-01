@@ -1,0 +1,12 @@
+server:
+    port: 8081
+spring:
+    application:
+        name: product-service
+    datasource:
+        url: jdbc:postgresql://localhost:5432/product_db
+        username: ${DB_USER}
+        password: ${DB_PASSWORD}
+    jpa:
+        hibernate:
+            ddl-auto: update
