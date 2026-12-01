@@ -5,8 +5,8 @@ spring:
         name: product-service
     datasource:
         url: jdbc:postgresql://localhost:5432/product_db
-        username: ${DB_USER}
-        password: ${DB_PASSWORD}
+        username: ${PRODUCT_DB_USER}
+        password: ${PRODUCT_DB_PASSWORD}
     jpa:
         hibernate:
-            ddl-auto: update
+            ddl-auto: validate
